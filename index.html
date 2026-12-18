@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Свободные шахматы</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Свободные шахматы</h1>
+<div id="board"></div>
+
+<h3>Создать фигуру</h3>
+<div id="palette"></div>
+
+<button onclick="mode='move'; selected=null; draw()">Ход</button>
+<button onclick="mode='erase'; selected=null; draw()">Удалить</button>
+<button onclick="undo()">↩</button>
+<button onclick="clearBoard()">Очистить</button>
+<button onclick="reset()">Заново</button>
+
+<p id="status">Выбери фигуру, затем клетку.</p>
+
+<script src="app.js"></script>
+</body>
+</html>
